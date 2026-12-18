@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Badeggi Radio 90.1 FM — Your Voice. Your Community. Your Radio.</title>
+  <meta name="description" content="Badeggi Radio 90.1 FM — Uphill, Minna, Niger State. News, programmes and community broadcasting in English and Hausa. Independent redesign demonstration by Falalu Creative Studio.">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">
+    globalThis.tailwind = globalThis.tailwind || {};
+    globalThis.tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            'primary': '#C8102E',
+            'on-primary': '#FFFFFF',
+            'primary-container': '#FFDAD8',
+            'on-primary-container': '#410007',
+            'secondary': '#151515',
+            'on-secondary': '#FFFFFF',
+            'surface': '#FFFFFF',
+            'on-surface': '#151515',
+            'surface-container-low': '#F5F5F5',
+            'surface-container': '#EBE9E8',
+            'surface-container-high': '#E5E2E1',
+            'on-surface-variant': '#474646',
+            'outline': '#787776',
+            'outline-variant': '#C8C6C5',
+            'success': '#1B6E3A',
+            'error': '#BA1A1A',
+          },
+          borderRadius: {
+            'none': '0px', 'sm': '2px', 'DEFAULT': '4px', 'md': '6px', 'lg': '8px', 'full': '9999px',
+          },
+          spacing: {
+            'gutter-xs': '4px', 'gutter-sm': '8px', 'gutter-md': '16px',
+            'gutter-lg': '24px', 'gutter-xl': '32px', 'section': '56px', 'page-margin': '24px',
+          },
+          fontFamily: {
+            'display': ['"STIX Two Text"', 'Georgia', 'serif'],
+            'headline': ['"STIX Two Text"', 'Georgia', 'serif'],
+            'body': ['"Lato"', 'system-ui', 'sans-serif'],
+            'label': ['"Lato"', 'system-ui', 'sans-serif'],
+            'mono': ['"Spline Sans Mono"', 'monospace'],
+          },
+          fontSize: {
+            'display-xl': ['56px', { lineHeight: '60px', letterSpacing: '-0.75px', fontWeight: '700' }],
+            'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '700' }],
+            'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+            'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '700' }],
+            'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '700' }],
+            'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '700' }],
+            'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+            'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+            'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+            'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+            'body-md': ['15px', { lineHeight: '23px', letterSpacing: '0px', fontWeight: '400' }],
+            'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0.1px', fontWeight: '400' }],
+            'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '700' }],
+            'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '700' }],
+            'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '500' }],
+            'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+          },
+          maxWidth: { 'prose': '68ch' },
+          transitionTimingFunction: {
+            'editorial': 'cubic-bezier(0.2, 0, 0, 1)',
+          },
+        },
+      },
+    };
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:wght@700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+    [hidden] { display: none !important; }
+
+    html { scroll-behavior: smooth; }
+
+    .skip-link {
+      position: absolute; left: -9999px; top: 0;
+      background: #C8102E; color: #FFFFFF;
+      padding: 12px 20px; border-radius: 2px;
+      font-family: 'Lato', system-ui, sans-serif; font-size: 14px; font-weight: 700;
+      z-index: 100;
+    }
+    .skip-link:focus { left: 16px; top: 16px; }
+
+    a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible {
+      outline: 2px solid #C8102E;
+      outline-offset: 3px;
+      border-radius: 2px;
+    }
+
+    [data-reveal] {
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity 0.7s cubic-bezier(0.2, 0, 0, 1), transform 0.7s cubic-bezier(0.2, 0, 0, 1);
+    }
+    [data-reveal].is-visible { opacity: 1; transform: translateY(0); }
+
+    .arrow-slide { display: inline-block; transition: transform 0.25s cubic-bezier(0.2, 0, 0, 1); }
+    .group:hover .arrow-slide { transform: translateX(3px); }
+
+    /* Real social brand logos */
+    .social-icon { width: 16px; height: 16px; display: block; fill: currentColor; }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      [data-reveal] { opacity: 1; transform: none; transition: none; }
+      *, *::before, *::after {
+        animation-duration: 0.001ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.001ms !important;
+      }
+      .arrow-slide { transition: none; }
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <div class="min-h-screen flex flex-col">
+
+    <!-- HEADER -->
+    <header class="bg-surface border-b border-outline-variant sticky top-0 z-40">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin h-16 flex items-center justify-between gap-gutter-sm md:gap-gutter-md">
+        <a href="index.html" class="flex items-center gap-gutter-sm shrink-0 min-w-0" aria-label="Badeggi Radio 90.1 FM Home">
+          <span class="w-9 h-9 md:w-10 md:h-10 bg-primary text-on-primary flex items-center justify-center font-headline text-title-md rounded-sm shrink-0">BR</span>
+          <span class="font-headline text-title-lg md:text-headline-sm leading-none text-on-surface tracking-tight whitespace-nowrap">BADEGGI RADIO</span>
+        </a>
+
+        <nav class="hidden min-[960px]:flex items-center gap-4 xl:gap-gutter-lg" aria-label="Primary Navigation">
+          <a href="index.html" aria-current="page" class="font-label text-label-lg text-primary border-b-2 border-primary py-5">Home</a>
+          <a href="news-listing.html" class="font-label text-label-lg text-on-surface hover:text-primary py-5 transition-colors">News</a>
+          <a href="hausa-news.html" class="font-label text-label-lg text-on-surface hover:text-primary py-5 transition-colors">Hausa</a>
+          <a href="programmes.html" class="font-label text-label-lg text-on-surface hover:text-primary py-5 transition-colors">Programmes</a>
+          <a href="presenters.html" class="font-label text-label-lg text-on-surface hover:text-primary py-5 transition-colors">Presenters</a>
+          <a href="about.html" class="font-label text-label-lg text-on-surface hover:text-primary py-5 transition-colors">About</a>
+          <a href="contact.html" class="font-label text-label-lg text-on-surface hover:text-primary py-5 transition-colors">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-xs md:gap-gutter-sm shrink-0">
+          <button type="button" id="search-toggle-btn" aria-label="Toggle search bar" aria-expanded="false" aria-controls="search-bar-panel" class="inline-flex items-center justify-center w-9 h-9 md:w-10 md:h-10 rounded-sm border border-outline-variant text-on-surface hover:bg-surface-container-low hover:border-outline transition-colors">
+            <span class="material-symbols-outlined text-title-md md:text-title-lg" aria-hidden="true">search</span>
+          </button>
+          <a href="#programmes" class="inline-flex items-center justify-center gap-gutter-xs md:gap-gutter-sm px-gutter-sm md:px-gutter-lg py-2 md:py-2.5 rounded-sm bg-primary text-on-primary font-label text-label-sm whitespace-nowrap hover:bg-secondary transition-colors">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">radio</span>
+            <span>Listen Live</span>
+          </a>
+          <button type="button" id="mobile-menu-btn" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer" class="min-[960px]:hidden inline-flex items-center justify-center w-9 h-9 rounded-sm border border-outline-variant text-on-surface hover:bg-surface-container-low transition-colors">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <div id="search-bar-panel" hidden class="border-t border-outline-variant bg-surface-container-low">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-gutter-md flex items-center gap-gutter-md">
+          <div class="relative flex-1 flex items-center">
+            <span aria-hidden="true" class="material-symbols-outlined absolute left-3 text-on-surface-variant text-title-md">search</span>
+            <input type="search" id="global-search-input" placeholder="Search news, programmes or Hausa headlines..." class="w-full pl-10 pr-gutter-md py-2.5 rounded-sm bg-surface border border-outline text-on-surface font-body text-body-md focus:border-primary focus:outline-none">
+          </div>
+          <a href="news-listing.html" class="px-gutter-lg py-2.5 rounded-sm bg-secondary text-on-secondary font-label text-label-lg hover:bg-primary transition-colors">Search</a>
+        </div>
+      </div>
+
+      <nav id="mobile-nav-drawer" hidden class="min-[960px]:hidden border-t border-outline-variant bg-surface px-gutter-md py-gutter-md" aria-label="Mobile Navigation">
+        <div class="flex flex-col gap-gutter-xs">
+          <a href="index.html" aria-current="page" class="px-gutter-md py-2.5 rounded-sm bg-surface-container-low text-primary font-label text-label-lg">Home</a>
+          <a href="news-listing.html" class="px-gutter-md py-2.5 rounded-sm text-on-surface hover:bg-surface-container-low font-label text-label-lg transition-colors">News</a>
+          <a href="hausa-news.html" class="px-gutter-md py-2.5 rounded-sm text-on-surface hover:bg-surface-container-low font-label text-label-lg transition-colors">Hausa News (Labaran Hausa)</a>
+          <a href="programmes.html" class="px-gutter-md py-2.5 rounded-sm text-on-surface hover:bg-surface-container-low font-label text-label-lg transition-colors">Programmes</a>
+          <a href="presenters.html" class="px-gutter-md py-2.5 rounded-sm text-on-surface hover:bg-surface-container-low font-label text-label-lg transition-colors">Presenters</a>
+          <a href="about.html" class="px-gutter-md py-2.5 rounded-sm text-on-surface hover:bg-surface-container-low font-label text-label-lg transition-colors">About</a>
+          <a href="contact.html" class="px-gutter-md py-2.5 rounded-sm text-on-surface hover:bg-surface-container-low font-label text-label-lg transition-colors">Contact</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main-content" class="flex-1">
+
+      <!-- HERO — image on top, copy below on white surface -->
+      <section class="border-b border-outline-variant bg-surface">
+        <div class="bg-secondary overflow-hidden">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBai0wZNXLBfARELJC1fNFI9iwuMeSBcttLBL9YX21JYZSx5BetUf4lI1peQr_A7Yy3kVQi9GyjjpYO7Aur0C4l5Imx5HNflH2Z-VYoNF12R1yoKj4mrD3eXqPY3f4qLZX81kc3ouyr-CRP9OVPHotsH3wwYdgRVMStpM2pY8xOaKTtvwDA5DxkzOsmCtV3HoPk2x6OmLufcJWZ4Hm7rCxVnJThfDhn-bF-NCEyMs-TNDyjPa0" alt="Badeggi Radio 90.1 FM broadcasting studio with condenser microphones and mixing console" class="w-full h-56 sm:h-72 md:h-96 lg:h-[440px] object-cover" fetchpriority="high">
+        </div>
+
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-8 sm:py-12 md:py-16">
+          <div class="max-w-3xl flex flex-col gap-gutter-md">
+            <div class="flex items-center gap-gutter-sm" aria-hidden="true">
+              <span class="inline-block w-8 h-0.5 bg-primary"></span>
+              <span class="font-mono text-mono-sm text-primary uppercase tracking-wider">90.1 FM · Minna, Niger State</span>
+            </div>
+            <h1 class="font-headline text-headline-lg-mobile sm:text-display-lg-mobile md:text-display-lg lg:text-display-xl text-on-surface text-balance">Your Voice. Your Community. Your Radio.</h1>
+            <p class="font-body text-body-md sm:text-body-lg text-on-surface-variant max-w-prose text-pretty">Stay informed, entertained and connected with Badeggi Radio 90.1 FM.</p>
+            <div class="flex flex-wrap items-center gap-gutter-sm sm:gap-gutter-md pt-gutter-xs">
+              <a href="#programmes" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md sm:px-gutter-lg py-2.5 sm:py-3.5 rounded-sm bg-primary text-on-primary font-label text-label-sm sm:text-label-lg hover:bg-secondary transition-colors">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">play_circle</span>
+                <span>Listen Live</span>
+              </a>
+              <a href="#latest-news" class="group inline-flex items-center justify-center gap-gutter-sm px-gutter-md sm:px-gutter-lg py-2.5 sm:py-3.5 rounded-sm border border-outline text-on-surface font-label text-label-sm sm:text-label-lg hover:border-primary hover:text-primary transition-colors">
+                <span>Explore Latest News</span>
+                <span class="material-symbols-outlined text-title-md arrow-slide" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- LATEST NEWS -->
+      <section id="latest-news" class="scroll-mt-20 py-section border-b border-outline-variant bg-surface" data-reveal>
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md border-b border-outline-variant pb-gutter-md">
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface">Latest News</h2>
+            <a href="news-listing.html" class="group inline-flex items-center gap-3 pl-4 pr-2 py-2 rounded-sm border border-outline-variant text-on-surface hover:border-primary hover:text-primary transition-colors font-label text-label-sm uppercase tracking-wider w-fit">
+              <span>All News Stories</span>
+              <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-primary/10 text-primary group-hover:bg-primary group-hover:text-on-primary transition-colors">
+                <span class="material-symbols-outlined text-[15px] arrow-slide" aria-hidden="true">arrow_forward</span>
+              </span>
+            </a>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-gutter-sm" role="tablist" aria-label="News categories">
+            <button type="button" data-cat-filter="all" aria-pressed="true" class="cat-tab px-gutter-md py-1.5 rounded-sm bg-secondary text-on-secondary font-label text-label-sm uppercase transition-colors">All</button>
+            <button type="button" data-cat-filter="Politics" aria-pressed="false" class="cat-tab px-gutter-md py-1.5 rounded-sm bg-surface-container-low text-on-surface hover:bg-surface-container font-label text-label-sm uppercase transition-colors">Politics</button>
+            <button type="button" data-cat-filter="Business" aria-pressed="false" class="cat-tab px-gutter-md py-1.5 rounded-sm bg-surface-container-low text-on-surface hover:bg-surface-container font-label text-label-sm uppercase transition-colors">Business</button>
+            <button type="button" data-cat-filter="Education" aria-pressed="false" class="cat-tab px-gutter-md py-1.5 rounded-sm bg-surface-container-low text-on-surface hover:bg-surface-container font-label text-label-sm uppercase transition-colors">Education</button>
+            <button type="button" data-cat-filter="Technology" aria-pressed="false" class="cat-tab px-gutter-md py-1.5 rounded-sm bg-surface-container-low text-on-surface hover:bg-surface-container font-label text-label-sm uppercase transition-colors">Technology</button>
+            <button type="button" data-cat-filter="Sports" aria-pressed="false" class="cat-tab px-gutter-md py-1.5 rounded-sm bg-surface-container-low text-on-surface hover:bg-surface-container font-label text-label-sm uppercase transition-colors">Sports</button>
+            <button type="button" data-cat-filter="Entertainment" aria-pressed="false" class="cat-tab px-gutter-md py-1.5 rounded-sm bg-surface-container-low text-on-surface hover:bg-surface-container font-label text-label-sm uppercase transition-colors">Entertainment</button>
+            <button type="button" data-cat-filter="Community News" aria-pressed="false" class="cat-tab px-gutter-md py-1.5 rounded-sm bg-surface-container-low text-on-surface hover:bg-surface-container font-label text-label-sm uppercase transition-colors">Community News</button>
+            <button type="button" data-cat-filter="World News" aria-pressed="false" class="cat-tab px-gutter-md py-1.5 rounded-sm bg-surface-container-low text-on-surface hover:bg-surface-container font-label text-label-sm uppercase transition-colors">World News</button>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl">
+            <!-- Featured story -->
+            <article class="lg:col-span-7 group flex flex-col bg-surface border border-outline-variant hover:border-outline rounded-sm overflow-hidden transition-colors" data-news-cat="Community News">
+              <a href="news-article.html" class="block aspect-video w-full bg-surface-container overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrApXENOgeJB8F4R_i_aURBl4cdoJDZ_2QME2nyh5VaW351unoKqSPXQBtd7-cGnzJEVdF9YTk1hbYoI6Vx6-eE9RA9mNXTyLTRziRkImR0nWjh4xcnchqGDt-_V1_XZbMdKjYd39JSwTESlnVPLQdSQ3BEc99DFjic4dCA6fEjiJQV3xxb6_CWUhIocpwos9rFSLbtYmxchPBOT4m2WGHEUXLkVzp8qS4n2xXU2nk7RLBWOOrfZPNLj" alt="Community leaders town hall meeting in Minna" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-700 ease-editorial">
+              </a>
+              <div class="p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-md flex-1 justify-between">
+                <div class="flex flex-col gap-gutter-sm">
+                  <div class="flex flex-wrap items-center gap-x-2.5 gap-y-1">
+                    <span class="inline-block w-3 h-0.5 bg-primary" aria-hidden="true"></span>
+                    <span class="font-label text-label-sm uppercase text-primary tracking-wider">Community News</span>
+                    <span class="text-outline-variant" aria-hidden="true">·</span>
+                    <span class="font-mono text-mono-sm text-on-surface-variant tabular-nums">18 Dec 2026</span>
+                  </div>
+                  <h3 class="font-headline text-headline-md text-on-surface text-balance">
+                    <a href="news-article.html" class="hover:text-primary transition-colors">Minna Civic Forum Highlights Rural Infrastructure Priorities Across Niger State</a>
+                  </h3>
+                </div>
+                <div class="pt-gutter-sm border-t border-outline-variant">
+                  <a href="news-article.html" class="group inline-flex items-center gap-gutter-xs font-label text-label-lg text-primary hover:underline">
+                    <span>Read More</span>
+                    <span class="material-symbols-outlined text-title-md arrow-slide" aria-hidden="true">arrow_forward</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Sidebar cards -->
+            <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+              <article data-news-cat="Business" class="group flex flex-col sm:flex-row bg-surface border border-outline-variant hover:border-outline rounded-sm overflow-hidden transition-colors">
+                <a href="news-article.html" class="sm:w-44 aspect-video sm:aspect-auto shrink-0 bg-surface-container overflow-hidden block">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrDlGqDvn1JDWMDwozgNXoj2VAyIrBNWUB8yPs3iBkemf6CyZZ37KHFgMBkmrZ8ITJvwdhu0LdAkXUgOhCFcoVXIfD2xj_nCsidCo4OYsWKvFWmQBmoAa4mn8z4F1qB5A0EQPbz45YRygNTYRWnnW6S2wF8qOUa54CbiytThCAWPNBqu1Fer7vO-49Y1QxN0aQ7iwAOaZNLypHzUn40gahIgwKFS9RKnx1JRjrQBAm4HGJhiStbgMA" alt="Nigerian agricultural grain market" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-[1.05] transition-transform duration-700 ease-editorial">
+                </a>
+                <div class="p-gutter-md flex flex-col gap-gutter-xs justify-between">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <div class="flex flex-wrap items-center gap-x-2 gap-y-0.5">
+                      <span class="inline-block w-2.5 h-0.5 bg-primary" aria-hidden="true"></span>
+                      <span class="font-label text-label-sm uppercase text-primary tracking-wider">Business</span>
+                      <span class="text-outline-variant" aria-hidden="true">·</span>
+                      <span class="font-mono text-mono-sm text-on-surface-variant tabular-nums">18 Dec 2026</span>
+                    </div>
+                    <h3 class="font-headline text-title-lg text-on-surface">
+                      <a href="news-article.html" class="hover:text-primary transition-colors">Agricultural Cooperatives Expand Grain Storage Capacity</a>
+                    </h3>
+                  </div>
+                  <a href="news-article.html" class="group inline-flex items-center gap-gutter-xs font-label text-label-sm text-primary hover:underline uppercase">
+                    <span>Read More</span>
+                    <span class="material-symbols-outlined text-title-sm arrow-slide" aria-hidden="true">arrow_forward</span>
+                  </a>
+                </div>
+              </article>
+
+              <article data-news-cat="Education" class="group flex flex-col sm:flex-row bg-surface border border-outline-variant hover:border-outline rounded-sm overflow-hidden transition-colors">
+                <a href="news-article.html" class="sm:w-44 aspect-video sm:aspect-auto shrink-0 bg-surface-container overflow-hidden block">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrC15nUAkBMgWPlXHSr5FRZSDOnvb_Pr4qZ2F-3PhgVjlUBH84dU9uH7KSgAY479w_MhDyTWT7JkvscCuc8RyMLHQ0eU-KjzqTOkJHJu_WxzGvJmRpxsuG_wz75u4kHdYzWQR5SJYVIWhbZfsAvlYlbtAGMkvBvkhH8AqeeAYx24-BldWRxo72Gwx3iBy0ousPB5Db1xWd4-TG2SHq6tnnN7wdvpjc8O1kjj44H7WawaDWOT6xy07HRR" alt="Nigerian university students in library" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-[1.05] transition-transform duration-700 ease-editorial">
+                </a>
+                <div class="p-gutter-md flex flex-col gap-gutter-xs justify-between">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <div class="flex flex-wrap items-center gap-x-2 gap-y-0.5">
+                      <span class="inline-block w-2.5 h-0.5 bg-primary" aria-hidden="true"></span>
+                      <span class="font-label text-label-sm uppercase text-primary tracking-wider">Education</span>
+                      <span class="text-outline-variant" aria-hidden="true">·</span>
+                      <span class="font-mono text-mono-sm text-on-surface-variant tabular-nums">17 Dec 2026</span>
+                    </div>
+                    <h3 class="font-headline text-title-lg text-on-surface">
+                      <a href="news-article.html" class="hover:text-primary transition-colors">Digital Literacy Initiative Launches Across Secondary Schools</a>
+                    </h3>
+                  </div>
+                  <a href="news-article.html" class="group inline-flex items-center gap-gutter-xs font-label text-label-sm text-primary hover:underline uppercase">
+                    <span>Read More</span>
+                    <span class="material-symbols-outlined text-title-sm arrow-slide" aria-hidden="true">arrow_forward</span>
+                  </a>
+                </div>
+              </article>
+
+              <article data-news-cat="Sports" class="group flex flex-col sm:flex-row bg-surface border border-outline-variant hover:border-outline rounded-sm overflow-hidden transition-colors">
+                <a href="news-article.html" class="sm:w-44 aspect-video sm:aspect-auto shrink-0 bg-surface-container overflow-hidden block">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrDEJWfmpVynNohKmf19ooUEGCgc05h-gyKgHtjaPuJQnVlhFbpyGCMVS9do_Nsos_l81UJaVNxjHbujwDC8EZR7E-e_F7gAjsH3Qblx3SJZX6AcPnusHI1r01hScJHZIj5o5tIsl9oCvmUD_1F0-JV5ezo3al3TCy8GQ8T0PXDwXA-yYgXgQ4wlqiBo3NxrDMBNw7fblzZf30HseBt9ldVfamQCChFjG-he2clk6MgIUI0KYek" alt="Nigerian football match action" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-[1.05] transition-transform duration-700 ease-editorial">
+                </a>
+                <div class="p-gutter-md flex flex-col gap-gutter-xs justify-between">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <div class="flex flex-wrap items-center gap-x-2 gap-y-0.5">
+                      <span class="inline-block w-2.5 h-0.5 bg-primary" aria-hidden="true"></span>
+                      <span class="font-label text-label-sm uppercase text-primary tracking-wider">Sports</span>
+                      <span class="text-outline-variant" aria-hidden="true">·</span>
+                      <span class="font-mono text-mono-sm text-on-surface-variant tabular-nums">17 Dec 2026</span>
+                    </div>
+                    <h3 class="font-headline text-title-lg text-on-surface">
+                      <a href="news-article.html" class="hover:text-primary transition-colors">Regional Football Derby Draws Record Crowd in Minna</a>
+                    </h3>
+                  </div>
+                  <a href="news-article.html" class="group inline-flex items-center gap-gutter-xs font-label text-label-sm text-primary hover:underline uppercase">
+                    <span>Read More</span>
+                    <span class="material-symbols-outlined text-title-sm arrow-slide" aria-hidden="true">arrow_forward</span>
+                  </a>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROGRAMMES — all cards unified -->
+      <section id="programmes" class="scroll-mt-20 py-section bg-surface-container-low border-b border-outline-variant" data-reveal>
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md border-b border-outline-variant pb-gutter-md">
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface">Radio Programmes</h2>
+            <a href="programmes.html" class="group font-label text-label-lg text-primary hover:underline inline-flex items-center gap-gutter-xs">
+              <span>Full Programme Guide</span>
+              <span class="material-symbols-outlined text-title-md arrow-slide" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <article class="group flex flex-col bg-surface border border-outline-variant hover:border-outline rounded-sm overflow-hidden transition-colors h-full">
+              <div class="aspect-video w-full bg-surface-container overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAV8JPwCZRc8LuMuKiHv5MUAkWQhG6GyTDHk5gqxifY6KXNnH3DJK3OUmveB2prjLSZEQ6iVyc864mNESvvud2KYOVuif8xrXA26J8lSuVZrrlymqp0JMI8kbvGiyEMOP2uSat6BcpKaDOpcNsNjywsCZy-ZG1bNu7R47lUWyCTMIIcw3Wa-0_qrD5E67oWMusQKpvNZv-2hH-ffe6vTdy1DGfyGo4Dg6JpzZMvPDWkSsI1e_RnEQ" alt="Morning broadcast studio hosts" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-[1.05] transition-transform duration-700 ease-editorial">
+              </div>
+              <div class="p-gutter-md md:p-gutter-lg flex flex-col gap-gutter-xs flex-1">
+                <span class="inline-flex items-center gap-gutter-sm font-mono text-mono-sm text-primary uppercase tracking-wider">
+                  <span class="inline-block w-4 h-0.5 bg-primary" aria-hidden="true"></span>
+                  Mon–Fri · 06:30–09:00
+                </span>
+                <h3 class="font-headline text-title-lg text-on-surface">
+                  <a href="programme-detail.html" class="hover:text-primary transition-colors">Morning Civic Briefing <span class="text-outline font-normal">(Sample)</span></a>
+                </h3>
+                <p class="font-body text-body-sm text-on-surface-variant">Presenter Placeholder: [Host Name 1]</p>
+                <a href="programme-detail.html" class="inline-flex items-center gap-gutter-xs mt-gutter-xs font-label text-label-sm text-primary hover:underline uppercase tracking-wide w-fit">
+                  <span>View Programme</span>
+                  <span class="material-symbols-outlined text-title-sm arrow-slide" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </article>
+
+            <article class="group flex flex-col bg-surface border border-outline-variant hover:border-outline rounded-sm overflow-hidden transition-colors h-full">
+              <div class="aspect-video w-full bg-surface-container overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAeahP-sP4ZzdlWID8EDP-Zw7Ux8xlmCGzcgM-u-11n0JlxCxN9nd1JmnRo7PYEqloRRgY3pj7fs9XITRGr6HdiXkGtid-a7Vwd1e7Da9KomUTXMLl6iAz_RbEwRGo7ZmeVBjXi2XGMU4eFL0roR0ZcBDfSfvbQq1fmI4lPV5-l6IA8AEp5mvwK8w8faNIqqCjrSOep7FPOxhmGkiCD8edPLI1JrmsBH-mKjeIKXhofYDCaNR1AM4tkOlI-rQ" alt="Traditional Northern Nigerian instruments in studio" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-[1.05] transition-transform duration-700 ease-editorial">
+              </div>
+              <div class="p-gutter-md md:p-gutter-lg flex flex-col gap-gutter-xs flex-1">
+                <span class="inline-flex items-center gap-gutter-sm font-mono text-mono-sm text-primary uppercase tracking-wider">
+                  <span class="inline-block w-4 h-0.5 bg-primary" aria-hidden="true"></span>
+                  Sat · 16:00–18:00
+                </span>
+                <h3 class="font-headline text-title-lg text-on-surface">
+                  <a href="programme-detail.html" class="hover:text-primary transition-colors">Arewa Heritage &amp; Culture <span class="text-outline font-normal">(Sample)</span></a>
+                </h3>
+                <p class="font-body text-body-sm text-on-surface-variant">Presenter Placeholder: [Host Name 2]</p>
+                <a href="programme-detail.html" class="inline-flex items-center gap-gutter-xs mt-gutter-xs font-label text-label-sm text-primary hover:underline uppercase tracking-wide w-fit">
+                  <span>View Programme</span>
+                  <span class="material-symbols-outlined text-title-sm arrow-slide" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </article>
+
+            <article class="group flex flex-col bg-surface border border-outline-variant hover:border-outline rounded-sm overflow-hidden transition-colors h-full">
+              <div class="aspect-video w-full bg-surface-container overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDEJWfmpVynNohKmf19ooUEGCgc05h-gyKgHtjaPuJQnVlhFbpyGCMVS9do_Nsos_l81UJaVNxjHbujwDC8EZR7E-e_F7gAjsH3Qblx3SJZX6AcPnusHI1r01hScJHZIj5o5tIsl9oCvmUD_1F0-JV5ezo3al3TCy8GQ8T0PXDwXA-yYgXgQ4wlqiBo3NxrDMBNw7fblzZf30HseBt9ldVfamQCChFjG-he2clk6MgIUI0KYek" alt="Sports broadcast coverage" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-[1.05] transition-transform duration-700 ease-editorial">
+              </div>
+              <div class="p-gutter-md md:p-gutter-lg flex flex-col gap-gutter-xs flex-1">
+                <span class="inline-flex items-center gap-gutter-sm font-mono text-mono-sm text-primary uppercase tracking-wider">
+                  <span class="inline-block w-4 h-0.5 bg-primary" aria-hidden="true"></span>
+                  Daily · 19:00–20:00
+                </span>
+                <h3 class="font-headline text-title-lg text-on-surface">
+                  <a href="programme-detail.html" class="hover:text-primary transition-colors">90.1 Sports &amp; Youth Desk <span class="text-outline font-normal">(Sample)</span></a>
+                </h3>
+                <p class="font-body text-body-sm text-on-surface-variant">Presenter Placeholder: [Host Name 3]</p>
+                <a href="programme-detail.html" class="inline-flex items-center gap-gutter-xs mt-gutter-xs font-label text-label-sm text-primary hover:underline uppercase tracking-wide w-fit">
+                  <span>View Programme</span>
+                  <span class="material-symbols-outlined text-title-sm arrow-slide" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- PRESENTERS -->
+      <section class="py-section bg-surface border-b border-outline-variant" data-reveal>
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md border-b border-outline-variant pb-gutter-md">
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface">Meet Our Presenters</h2>
+            <a href="presenters.html" class="group font-label text-label-lg text-primary hover:underline inline-flex items-center gap-gutter-xs">
+              <span>All Presenter Profiles</span>
+              <span class="material-symbols-outlined text-title-md arrow-slide" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+
+          <div class="flex flex-col divide-y divide-outline-variant">
+            <article class="group py-gutter-lg first:pt-0 last:pb-0 flex flex-col sm:flex-row gap-gutter-lg items-start">
+              <div class="w-24 h-24 sm:w-32 sm:h-32 rounded-sm overflow-hidden bg-surface-container shrink-0">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDNlLQ-xBsk6GWISkA5BPhB2IIzODLChzbG1GOgGyueAHY-hFIqgTxxdBqIZ3mm82GYIyTGEBtEXvRT3ZTYfJ5lcRVNyX4rROP1qf83Z6-Dlkpj1LD4tCcqCO40i_4djfthncJqKmjuzgOOqvAKJlkiePr4eZm_cH_8hxhNnorV4mlBquVvS8l23QODDlNvkgyqSX5mVHne3zYhFlF_tYk-t5j2gIwEO-cVQVszka27vjBU3a4" alt="Presenter portrait placeholder 1" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-[1.05] transition-transform duration-700 ease-editorial">
+              </div>
+              <div class="flex flex-col gap-gutter-xs flex-1 min-w-0">
+                <h3 class="font-headline text-headline-sm text-on-surface">[Presenter Name 1]</h3>
+                <span class="font-mono text-mono-sm text-primary">Programme: [Morning Briefing]</span>
+                <p class="font-body text-body-md text-on-surface-variant max-w-prose pt-gutter-xs">Short biography placeholder describing broadcast journalism experience, civic reporting focus and listener engagement.</p>
+              </div>
+            </article>
+
+            <article class="group py-gutter-lg flex flex-col sm:flex-row gap-gutter-lg items-start">
+              <div class="w-24 h-24 sm:w-32 sm:h-32 rounded-sm overflow-hidden bg-surface-container shrink-0">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrB4_XrFzbDMLmdN_jMdsrvkNAEWVLbOlsgxZv7qAf0DyGHkGQNjL3uBUooY40C7x35LxBtb7OB2R0pC-B1z37dTfqGa0X_p6wpRjZZsVv_Z6SKvAWXHNjAwUVUPOH8pTwmtewm15pJMNC0XWcq1x0Y5tkJS2IBGVSMTj4RAapVFWr1UKAR7CpvrItjl0Xmk1ONSrdDGR31fxe7fq23tccGyDzXkA7lQzFtL3KkDrJRNDXR4lEU" alt="Presenter portrait placeholder 2" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-[1.05] transition-transform duration-700 ease-editorial">
+              </div>
+              <div class="flex flex-col gap-gutter-xs flex-1 min-w-0">
+                <h3 class="font-headline text-headline-sm text-on-surface">[Presenter Name 2]</h3>
+                <span class="font-mono text-mono-sm text-primary">Programme: [Hausa News Desk]</span>
+                <p class="font-body text-body-md text-on-surface-variant max-w-prose pt-gutter-xs">Short biography placeholder highlighting bilingual English and Hausa broadcasting, community interviews and cultural programming.</p>
+              </div>
+            </article>
+
+            <article class="group py-gutter-lg last:pb-0 flex flex-col sm:flex-row gap-gutter-lg items-start">
+              <div class="w-24 h-24 sm:w-32 sm:h-32 rounded-sm overflow-hidden bg-surface-container shrink-0">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDsYuBj7xb6gkKiS5A4v7zFvGkH9B1EwvUeqSm1Rz75Z2ZbaS9ZHvwm6mi_vDKtWof1rqLourXzbMwOi0NKntuZhjgRvQgBIZcuhNfYqUAQhdAlnsMXDvrG3bUTCcdQUtluyVixeIOeysA1SCGBil71FlhkpSSXay9e1e8rSc5QVeL8xwojFZCT6b211sCT6ZT8qC5QniR55nqNKdw6xbt2HcbfLGRcP7eweiPpBwR3zgUtnyB5" alt="Presenter portrait placeholder 3" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-[1.05] transition-transform duration-700 ease-editorial">
+              </div>
+              <div class="flex flex-col gap-gutter-xs flex-1 min-w-0">
+                <h3 class="font-headline text-headline-sm text-on-surface">[Presenter Name 3]</h3>
+                <span class="font-mono text-mono-sm text-primary">Programme: [Sports &amp; Youth]</span>
+                <p class="font-body text-body-md text-on-surface-variant max-w-prose pt-gutter-xs">Short biography placeholder covering live sports commentary, digital innovation stories and evening music curation.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- HAUSA & ENGLISH -->
+      <section class="py-section bg-secondary text-on-secondary border-b border-outline" data-reveal>
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md border-b border-outline pb-gutter-md">
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-secondary">English &amp; Hausa News Highlights</h2>
+            <a href="hausa-news.html" class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-sm bg-primary text-on-primary font-label text-label-lg hover:bg-surface hover:text-on-surface transition-colors">
+              <span>Visit Labaran Hausa</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">translate</span>
+            </a>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-xl">
+            <div class="p-gutter-lg bg-on-surface-variant/25 border border-outline rounded-sm flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between border-b border-outline pb-gutter-sm">
+                <span class="font-label text-label-lg text-on-secondary">English Highlights</span>
+                <span class="font-mono text-mono-sm text-primary-container">EN</span>
+              </div>
+              <ul class="flex flex-col gap-gutter-md">
+                <li class="border-b border-outline/60 pb-gutter-sm">
+                  <a href="news-article.html" class="font-headline text-title-lg text-on-secondary hover:text-primary-container transition-colors block">Niger State Farmers Receive Seasonal Weather Advisory</a>
+                  <span class="font-mono text-mono-sm text-outline-variant tabular-nums">18 Dec 2026 · Agriculture</span>
+                </li>
+                <li>
+                  <a href="news-article.html" class="font-headline text-title-lg text-on-secondary hover:text-primary-container transition-colors block">Minna Tech Hub Announces Youth Radio &amp; Podcast Workshop</a>
+                  <span class="font-mono text-mono-sm text-outline-variant tabular-nums">17 Dec 2026 · Technology</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="p-gutter-lg bg-on-surface-variant/25 border border-outline rounded-sm flex flex-col gap-gutter-md" lang="ha">
+              <div class="flex items-center justify-between border-b border-outline pb-gutter-sm">
+                <span class="font-label text-label-lg text-on-secondary">Labaran Hausa</span>
+                <span class="font-mono text-mono-sm text-primary-container">HA</span>
+              </div>
+              <ul class="flex flex-col gap-gutter-md">
+                <li class="border-b border-outline/60 pb-gutter-sm">
+                  <a href="hausa-news.html" class="font-headline text-title-lg text-on-secondary hover:text-primary-container transition-colors block">Manoma a Jihar Neja Sun Samu Sabon Shirin Tallafin Noma</a>
+                  <span class="font-mono text-mono-sm text-outline-variant tabular-nums">18 Dec 2026 · Al'umma</span>
+                </li>
+                <li>
+                  <a href="hausa-news.html" class="font-headline text-title-lg text-on-secondary hover:text-primary-container transition-colors block">Taron Matasa Kan Fasahar Zamani da Aikin Jarida a Minna</a>
+                  <span class="font-mono text-mono-sm text-outline-variant tabular-nums">17 Dec 2026 · Fasaha</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-secondary text-on-secondary border-t border-outline">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-section grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="w-9 h-9 bg-primary text-on-primary flex items-center justify-center font-headline text-title-md rounded-sm">BR</span>
+            <span class="font-headline text-title-lg text-on-secondary">BADEGGI RADIO 90.1 FM</span>
+          </div>
+          <p class="font-body text-body-sm text-outline-variant inline-flex items-start gap-2">
+            <span class="material-symbols-outlined text-title-md text-primary-container shrink-0" aria-hidden="true">location_on</span>
+            <span>Uphill, Minna, Niger State, Nigeria.</span>
+          </p>
+          <p class="font-body text-body-sm text-primary-container">Independent website redesign concept by Falalu Creative Studio. Not officially operated by Badeggi Radio 90.1 FM.</p>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <h3 class="font-label text-label-lg text-on-secondary uppercase">Navigation</h3>
+          <ul class="flex flex-col gap-gutter-xs font-body text-body-sm text-outline-variant">
+            <li><a href="index.html" class="hover:text-on-secondary transition-colors">Home</a></li>
+            <li><a href="news-listing.html" class="hover:text-on-secondary transition-colors">News</a></li>
+            <li><a href="hausa-news.html" class="hover:text-on-secondary transition-colors">Hausa News</a></li>
+            <li><a href="programmes.html" class="hover:text-on-secondary transition-colors">Programmes</a></li>
+            <li><a href="presenters.html" class="hover:text-on-secondary transition-colors">Presenters</a></li>
+            <li><a href="about.html" class="hover:text-on-secondary transition-colors">About</a></li>
+            <li><a href="contact.html" class="hover:text-on-secondary transition-colors">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <h3 class="font-label text-label-lg text-on-secondary uppercase">News Categories</h3>
+          <ul class="grid grid-cols-2 gap-gutter-xs font-body text-body-sm text-outline-variant">
+            <li><a href="news-listing.html" class="hover:text-on-secondary transition-colors">Politics</a></li>
+            <li><a href="news-listing.html" class="hover:text-on-secondary transition-colors">Business</a></li>
+            <li><a href="news-listing.html" class="hover:text-on-secondary transition-colors">Education</a></li>
+            <li><a href="news-listing.html" class="hover:text-on-secondary transition-colors">Technology</a></li>
+            <li><a href="news-listing.html" class="hover:text-on-secondary transition-colors">Sports</a></li>
+            <li><a href="news-listing.html" class="hover:text-on-secondary transition-colors">Entertainment</a></li>
+            <li><a href="news-listing.html" class="hover:text-on-secondary transition-colors">Community News</a></li>
+            <li><a href="news-listing.html" class="hover:text-on-secondary transition-colors">World News</a></li>
+          </ul>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <h3 class="font-label text-label-lg text-on-secondary uppercase">Contact</h3>
+          <ul class="flex flex-col gap-gutter-xs font-body text-body-sm text-outline-variant">
+            <li>
+              <a href="mailto:badeggiradio901fm@gmail.com" class="inline-flex items-start gap-2 hover:text-on-secondary transition-colors">
+                <span class="material-symbols-outlined text-title-md text-primary-container shrink-0" aria-hidden="true">mail</span>
+                <span class="break-all">badeggiradio901fm@gmail.com</span>
+              </a>
+            </li>
+            <li>
+              <a href="tel:+2349138579001" class="inline-flex items-center gap-2 hover:text-on-secondary transition-colors">
+                <span class="material-symbols-outlined text-title-md text-primary-container shrink-0" aria-hidden="true">call</span>
+                <span class="font-mono text-mono-sm tabular-nums">+234 913 857 9001</span>
+              </a>
+            </li>
+          </ul>
+          <div class="flex flex-wrap items-center gap-gutter-sm pt-gutter-xs">
+            <span class="inline-flex items-center justify-center w-9 h-9 border border-outline rounded-sm text-outline-variant hover:text-on-secondary hover:border-on-secondary transition-colors" aria-label="X / Twitter (placeholder)" title="X / Twitter">
+              <svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+              </svg>
+            </span>
+            <span class="inline-flex items-center justify-center w-9 h-9 border border-outline rounded-sm text-outline-variant hover:text-on-secondary hover:border-on-secondary transition-colors" aria-label="Facebook (placeholder)" title="Facebook">
+              <svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+              </svg>
+            </span>
+            <span class="inline-flex items-center justify-center w-9 h-9 border border-outline rounded-sm text-outline-variant hover:text-on-secondary hover:border-on-secondary transition-colors" aria-label="YouTube (placeholder)" title="YouTube">
+              <svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+              </svg>
+            </span>
+          </div>
+        </div>
+      </div>
+      <div class="border-t border-outline">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-gutter-md flex flex-col sm:flex-row items-center justify-between gap-gutter-sm">
+          <p class="font-body text-body-sm text-outline-variant">© <span id="copyright-year">2026</span> Badeggi Radio 90.1 FM Redesign Concept — Presented by Falalu Creative Studio. Demo content only.</p>
+          <p class="font-mono text-mono-sm text-outline-variant">FRONTEND DEMONSTRATION ONLY</p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var yearEl = document.getElementById('copyright-year');
+      if (yearEl) yearEl.textContent = String(new Date().getFullYear());
+
+      // Mobile nav
+      var menuBtn = document.getElementById('mobile-menu-btn');
+      var mobileNav = document.getElementById('mobile-nav-drawer');
+      if (menuBtn && mobileNav) {
+        menuBtn.addEventListener('click', function () {
+          var isHidden = mobileNav.hasAttribute('hidden');
+          if (isHidden) {
+            mobileNav.removeAttribute('hidden');
+            menuBtn.setAttribute('aria-expanded', 'true');
+            var icon = menuBtn.querySelector('span');
+            if (icon) icon.textContent = 'close';
+          } else {
+            mobileNav.setAttribute('hidden', '');
+            menuBtn.setAttribute('aria-expanded', 'false');
+            var icon2 = menuBtn.querySelector('span');
+            if (icon2) icon2.textContent = 'menu';
+          }
+        });
+      }
+
+      // Search drawer
+      var searchBtn = document.getElementById('search-toggle-btn');
+      var searchPanel = document.getElementById('search-bar-panel');
+      if (searchBtn && searchPanel) {
+        searchBtn.addEventListener('click', function () {
+          var hidden = searchPanel.hasAttribute('hidden');
+          if (hidden) {
+            searchPanel.removeAttribute('hidden');
+            searchBtn.setAttribute('aria-expanded', 'true');
+            var input = document.getElementById('global-search-input');
+            if (input) input.focus();
+          } else {
+            searchPanel.setAttribute('hidden', '');
+            searchBtn.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+
+      // Category filter
+      var catTabs = document.querySelectorAll('.cat-tab');
+      var newsCards = document.querySelectorAll('[data-news-cat]');
+      catTabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          var cat = tab.getAttribute('data-cat-filter');
+          catTabs.forEach(function (t) {
+            t.classList.remove('bg-secondary', 'text-on-secondary');
+            t.classList.add('bg-surface-container-low', 'text-on-surface');
+            t.setAttribute('aria-pressed', 'false');
+          });
+          tab.classList.remove('bg-surface-container-low', 'text-on-surface');
+          tab.classList.add('bg-secondary', 'text-on-secondary');
+          tab.setAttribute('aria-pressed', 'true');
+          newsCards.forEach(function (card) {
+            if (cat === 'all' || card.getAttribute('data-news-cat') === cat) {
+              card.removeAttribute('hidden');
+            } else {
+              card.setAttribute('hidden', '');
+            }
+          });
+        });
+      });
+
+      // Scroll reveal — respects reduced-motion
+      if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window) {
+        var observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.08, rootMargin: '0px 0px -60px 0px' });
+        document.querySelectorAll('[data-reveal]').forEach(function (el) {
+          observer.observe(el);
+        });
+      } else {
+        document.querySelectorAll('[data-reveal]').forEach(function (el) {
+          el.classList.add('is-visible');
+        });
+      }
+    })();
+  </script>
+
+</body>
+                                                                                           </html>
