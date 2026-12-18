@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Badeggi Radio 90.1 FM</title>
+  <meta name="description" content="Contact Badeggi Radio 90.1 FM — Uphill, Minna, Niger State, Nigeria. Demonstration contact form for the proposed website redesign by Falalu Creative Studio.">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">
+    globalThis.tailwind = globalThis.tailwind || {};
+    globalThis.tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            'primary': '#C8102E',
+            'on-primary': '#FFFFFF',
+            'primary-container': '#FFDAD8',
+            'on-primary-container': '#410007',
+            'secondary': '#151515',
+            'on-secondary': '#FFFFFF',
+            'surface': '#FFFFFF',
+            'on-surface': '#151515',
+            'surface-container-low': '#F5F5F5',
+            'surface-container': '#EBE9E8',
+            'surface-container-high': '#E5E2E1',
+            'on-surface-variant': '#474646',
+            'outline': '#787776',
+            'outline-variant': '#C8C6C5',
+            'success': '#1B6E3A',
+            'error': '#BA1A1A',
+          },
+          borderRadius: {
+            'none': '0px', 'sm': '2px', 'DEFAULT': '4px', 'md': '6px', 'lg': '8px', 'full': '9999px',
+          },
+          spacing: {
+            'gutter-xs': '4px', 'gutter-sm': '8px', 'gutter-md': '16px',
+            'gutter-lg': '24px', 'gutter-xl': '32px', 'section': '56px', 'page-margin': '24px',
+          },
+          fontFamily: {
+            'display': ['"STIX Two Text"', 'Georgia', 'serif'],
+            'headline': ['"STIX Two Text"', 'Georgia', 'serif'],
+            'body': ['"Lato"', 'system-ui', 'sans-serif'],
+            'label': ['"Lato"', 'system-ui', 'sans-serif'],
+            'mono': ['"Spline Sans Mono"', 'monospace'],
+          },
+          fontSize: {
+            'display-xl': ['56px', { lineHeight: '60px', letterSpacing: '-0.75px', fontWeight: '700' }],
+            'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '700' }],
+            'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+            'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '700' }],
+            'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '700' }],
+            'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '700' }],
+            'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+            'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+            'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+            'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+            'body-md': ['15px', { lineHeight: '23px', letterSpacing: '0px', fontWeight: '400' }],
+            'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0.1px', fontWeight: '400' }],
+            'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '700' }],
+            'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '700' }],
+            'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '500' }],
+            'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+          },
+          maxWidth: { 'prose': '68ch' },
+          transitionTimingFunction: {
+            'editorial': 'cubic-bezier(0.2, 0, 0, 1)',
+          },
+        },
+      },
+    };
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:wght@700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+    [hidden] { display: none !important; }
+
+    html { scroll-behavior: smooth; }
+
+    .skip-link {
+      position: absolute; left: -9999px; top: 0;
+      background: #C8102E; color: #FFFFFF;
+      padding: 12px 20px; border-radius: 2px;
+      font-family: 'Lato', system-ui, sans-serif; font-size: 14px; font-weight: 700;
+      z-index: 100;
+    }
+    .skip-link:focus { left: 16px; top: 16px; }
+
+    a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible {
+      outline: 2px solid #C8102E;
+      outline-offset: 3px;
+      border-radius: 2px;
+    }
+
+    [data-reveal] {
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity 0.7s cubic-bezier(0.2, 0, 0, 1), transform 0.7s cubic-bezier(0.2, 0, 0, 1);
+    }
+    [data-reveal].is-visible { opacity: 1; transform: translateY(0); }
+
+    .arrow-slide { display: inline-block; transition: transform 0.25s cubic-bezier(0.2, 0, 0, 1); }
+    .group:hover .arrow-slide { transform: translateX(3px); }
+
+    .social-icon { width: 16px; height: 16px; display: block; fill: currentColor; }
+
+    /* Form field error state */
+    .field-input[aria-invalid="true"] {
+      border-color: #BA1A1A;
+      box-shadow: 0 0 0 1px #BA1A1A inset;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      [data-reveal] { opacity: 1; transform: none; transition: none; }
+      *, *::before, *::after {
+        animation-duration: 0.001ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.001ms !important;
+      }
+      .arrow-slide { transition: none; }
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <div class="min-h-screen flex flex-col">
+
+    <!-- HEADER -->
+    <header class="bg-surface border-b border-outline-variant sticky top-0 z-40">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin h-16 flex items-center justify-between gap-gutter-sm md:gap-gutter-md">
+        <a href="index.html" class="flex items-center gap-gutter-sm shrink-0 min-w-0" aria-label="Badeggi Radio 90.1 FM Home">
+          <span class="w-9 h-9 md:w-10 md:h-10 bg-primary text-on-primary flex items-center justify-center font-headline text-title-md rounded-sm shrink-0">BR</span>
+          <span class="font-headline text-title-lg md:text-headline-sm leading-none text-on-surface tracking-tight whitespace-nowrap">BADEGGI RADIO</span>
+        </a>
+
+        <nav class="hidden min-[960px]:flex items-center gap-4 xl:gap-gutter-lg" aria-label="Primary Navigation">
+          <a href="index.html" class="font-label text-label-lg text-on-surface hover:text-primary py-5 transition-colors">Home</a>
+          <a href="news-listing.html" class="font-label text-label-lg text-on-surface hover:text-primary py-5 transition-colors">News</a>
+          <a href="hausa-news.html" class="font-label text-label-lg text-on-surface hover:text-primary py-5 transition-colors">Hausa</a>
+          <a href="programmes.html" class="font-label text-label-lg text-on-surface hover:text-primary py-5 transition-colors">Programmes</a>
+          <a href="presenters.html" class="font-label text-label-lg text-on-surface hover:text-primary py-5 transition-colors">Presenters</a>
+          <a href="about.html" class="font-label text-label-lg text-on-surface hover:text-primary py-5 transition-colors">About</a>
+          <a href="contact.html" aria-current="page" class="font-label text-label-lg text-primary border-b-2 border-primary py-5">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-xs md:gap-gutter-sm shrink-0">
+          <button type="button" id="search-toggle-btn" aria-label="Toggle search bar" aria-expanded="false" aria-controls="search-bar-panel" class="inline-flex items-center justify-center w-9 h-9 md:w-10 md:h-10 rounded-sm border border-outline-variant text-on-surface hover:bg-surface-container-low hover:border-outline transition-colors">
+            <span class="material-symbols-outlined text-title-md md:text-title-lg" aria-hidden="true">search</span>
+          </button>
+          <a href="index.html#programmes" class="inline-flex items-center justify-center gap-gutter-xs md:gap-gutter-sm px-gutter-sm md:px-gutter-lg py-2 md:py-2.5 rounded-sm bg-primary text-on-primary font-label text-label-sm whitespace-nowrap hover:bg-secondary transition-colors">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">radio</span>
+            <span>Listen Live</span>
+          </a>
+          <button type="button" id="mobile-menu-btn" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer" class="min-[960px]:hidden inline-flex items-center justify-center w-9 h-9 rounded-sm border border-outline-variant text-on-surface hover:bg-surface-container-low transition-colors">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <div id="search-bar-panel" hidden class="border-t border-outline-variant bg-surface-container-low">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-gutter-md flex items-center gap-gutter-md">
+          <div class="relative flex-1 flex items-center">
+            <span aria-hidden="true" class="material-symbols-outlined absolute left-3 text-on-surface-variant text-title-md">search</span>
+            <input type="search" id="global-search-input" placeholder="Search news, programmes or Hausa headlines..." class="w-full pl-10 pr-gutter-md py-2.5 rounded-sm bg-surface border border-outline text-on-surface font-body text-body-md focus:border-primary focus:outline-none">
+          </div>
+          <a href="news-listing.html" class="px-gutter-lg py-2.5 rounded-sm bg-secondary text-on-secondary font-label text-label-lg hover:bg-primary transition-colors">Search</a>
+        </div>
+      </div>
+
+      <nav id="mobile-nav-drawer" hidden class="min-[960px]:hidden border-t border-outline-variant bg-surface px-gutter-md py-gutter-md" aria-label="Mobile Navigation">
+        <div class="flex flex-col gap-gutter-xs">
+          <a href="index.html" class="px-gutter-md py-2.5 rounded-sm text-on-surface hover:bg-surface-container-low font-label text-label-lg transition-colors">Home</a>
+          <a href="news-listing.html" class="px-gutter-md py-2.5 rounded-sm text-on-surface hover:bg-surface-container-low font-label text-label-lg transition-colors">News</a>
+          <a href="hausa-news.html" class="px-gutter-md py-2.5 rounded-sm text-on-surface hover:bg-surface-container-low font-label text-label-lg transition-colors">Hausa News (Labaran Hausa)</a>
+          <a href="programmes.html" class="px-gutter-md py-2.5 rounded-sm text-on-surface hover:bg-surface-container-low font-label text-label-lg transition-colors">Programmes</a>
+          <a href="presenters.html" class="px-gutter-md py-2.5 rounded-sm text-on-surface hover:bg-surface-container-low font-label text-label-lg transition-colors">Presenters</a>
+          <a href="about.html" class="px-gutter-md py-2.5 rounded-sm text-on-surface hover:bg-surface-container-low font-label text-label-lg transition-colors">About</a>
+          <a href="contact.html" aria-current="page" class="px-gutter-md py-2.5 rounded-sm bg-surface-container-low text-primary font-label text-label-lg">Contact</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main-content" class="flex-1">
+
+      <!-- PAGE HEADER -->
+      <section class="bg-surface-container-low border-b border-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-8 md:py-12 flex flex-col gap-gutter-md">
+          <h1 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface">Contact Badeggi Radio 90.1 FM</h1>
+          <p class="font-body text-body-md text-on-surface-variant max-w-prose">Reach the studio or send a message through the form below — demonstration content for the proposed website redesign.</p>
+        </div>
+      </section>
+
+      <!-- CONTACT METHODS -->
+      <section class="py-section bg-surface border-b border-outline-variant" data-reveal>
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-xl">
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg">
+
+            <a href="https://www.google.com/maps/search/?api=1&query=Uphill%2C+Minna%2C+Niger+State%2C+Nigeria" target="_blank" rel="noopener noreferrer" class="group flex flex-col gap-gutter-sm p-gutter-lg bg-surface border border-outline-variant hover:border-outline rounded-sm transition-colors">
+              <span class="inline-flex items-center justify-center w-10 h-10 rounded-sm bg-primary-container text-primary shrink-0" aria-hidden="true">
+                <span class="material-symbols-outlined text-title-lg">location_on</span>
+              </span>
+              <span class="font-label text-label-sm uppercase text-on-surface-variant tracking-wider">Studio Location</span>
+              <span class="font-body text-body-md text-on-surface leading-snug">Uphill, Minna,<br>Niger State, Nigeria.</span>
+              <span class="mt-auto inline-flex items-center gap-gutter-xs font-label text-label-sm text-primary uppercase tracking-wider">
+                <span>Open in Maps</span>
+                <span class="material-symbols-outlined text-title-sm arrow-slide" aria-hidden="true">arrow_forward</span>
+              </span>
+            </a>
+
+            <a href="tel:+2349138579001" class="group flex flex-col gap-gutter-sm p-gutter-lg bg-surface border border-outline-variant hover:border-outline rounded-sm transition-colors">
+              <span class="inline-flex items-center justify-center w-10 h-10 rounded-sm bg-primary-container text-primary shrink-0" aria-hidden="true">
+                <span class="material-symbols-outlined text-title-lg">call</span>
+              </span>
+              <span class="font-label text-label-sm uppercase text-on-surface-variant tracking-wider">Telephone</span>
+              <span class="font-mono text-mono-md text-on-surface tabular-nums leading-snug">+234 913 857 9001</span>
+              <span class="mt-auto inline-flex items-center gap-gutter-xs font-label text-label-sm text-primary uppercase tracking-wider">
+                <span>Call Station</span>
+                <span class="material-symbols-outlined text-title-sm arrow-slide" aria-hidden="true">arrow_forward</span>
+              </span>
+            </a>
+
+            <a href="mailto:badeggiradio901fm@gmail.com" class="group flex flex-col gap-gutter-sm p-gutter-lg bg-surface border border-outline-variant hover:border-outline rounded-sm transition-colors">
+              <span class="inline-flex items-center justify-center w-10 h-10 rounded-sm bg-primary-container text-primary shrink-0" aria-hidden="true">
+                <span class="material-symbols-outlined text-title-lg">mail</span>
+              </span>
+              <span class="font-label text-label-sm uppercase text-on-surface-variant tracking-wider">Email</span>
+              <span class="font-body text-body-md text-on-surface break-all leading-snug">badeggiradio901fm@gmail.com</span>
+              <span class="mt-auto inline-flex items-center gap-gutter-xs font-label text-label-sm text-primary uppercase tracking-wider">
+                <span>Email Station</span>
+                <span class="material-symbols-outlined text-title-sm arrow-slide" aria-hidden="true">arrow_forward</span>
+              </span>
+            </a>
+
+            <a href="index.html#programmes" class="group flex flex-col gap-gutter-sm p-gutter-lg bg-surface border border-outline-variant hover:border-outline rounded-sm transition-colors">
+              <span class="inline-flex items-center justify-center w-10 h-10 rounded-sm bg-primary-container text-primary shrink-0" aria-hidden="true">
+                <span class="material-symbols-outlined text-title-lg">radio</span>
+              </span>
+              <span class="font-label text-label-sm uppercase text-on-surface-variant tracking-wider">On Air</span>
+              <span class="font-body text-body-md text-on-surface leading-snug">90.1 FM · Minna</span>
+              <span class="mt-auto inline-flex items-center gap-gutter-xs font-label text-label-sm text-primary uppercase tracking-wider">
+                <span>See Programme Guide</span>
+                <span class="material-symbols-outlined text-title-sm arrow-slide" aria-hidden="true">arrow_forward</span>
+              </span>
+            </a>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- FORM + SIDEBAR -->
+      <section class="py-section bg-surface" data-reveal>
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl">
+
+          <!-- FORM COLUMN -->
+          <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+
+            <div class="flex flex-col gap-gutter-xs">
+              <h2 class="font-headline text-headline-md text-on-surface">Send a Message</h2>
+              <p class="font-body text-body-md text-on-surface-variant max-w-prose">Fill in your name, email and a short message. Fields are validated locally — no message is sent to a server in this demonstration.</p>
+            </div>
+
+            <!-- FORM -->
+            <form id="contact-form" class="flex flex-col gap-gutter-lg p-gutter-lg md:p-gutter-xl bg-surface border border-outline-variant rounded-sm" novalidate>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs">
+                  <label for="contact-name" class="font-label text-label-lg text-on-surface">Full Name <span class="text-primary" aria-hidden="true">*</span></label>
+                  <input id="contact-name" name="name" type="text" required autocomplete="name" placeholder="Your full name"
+                         class="field-input px-gutter-md py-2.5 rounded-sm bg-surface border border-outline text-on-surface font-body text-body-md focus:border-primary focus:outline-none"
+                         aria-describedby="contact-name-error">
+                  <span id="contact-name-error" class="font-body text-body-sm text-error" role="alert" hidden></span>
+                </div>
+
+                <div class="flex flex-col gap-gutter-xs">
+                  <label for="contact-email" class="font-label text-label-lg text-on-surface">Email Address <span class="text-primary" aria-hidden="true">*</span></label>
+                  <input id="contact-email" name="email" type="email" required autocomplete="email" placeholder="you@example.com"
+                         class="field-input px-gutter-md py-2.5 rounded-sm bg-surface border border-outline text-on-surface font-body text-body-md focus:border-primary focus:outline-none"
+                         aria-describedby="contact-email-error">
+                  <span id="contact-email-error" class="font-body text-body-sm text-error" role="alert" hidden></span>
+                </div>
+              </div>
+
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="contact-subject" class="font-label text-label-lg text-on-surface">Subject <span class="text-primary" aria-hidden="true">*</span></label>
+                <select id="contact-subject" name="subject" required
+                        class="field-input px-gutter-md py-2.5 rounded-sm bg-surface border border-outline text-on-surface font-body text-body-md focus:border-primary focus:outline-none"
+                        aria-describedby="contact-subject-error">
+                  <option value="">Select a subject…</option>
+                  <option value="news-tip">News tip</option>
+                  <option value="programme">Programme enquiry</option>
+                  <option value="feedback">Listener feedback</option>
+                  <option value="partnership">Advertising or partnership</option>
+                  <option value="technical">Technical issue</option>
+                  <option value="other">Other</option>
+                </select>
+                <span id="contact-subject-error" class="font-body text-body-sm text-error" role="alert" hidden></span>
+              </div>
+
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <label for="contact-message" class="font-label text-label-lg text-on-surface">Message <span class="text-primary" aria-hidden="true">*</span></label>
+                  <span id="contact-message-counter" class="font-mono text-mono-sm text-on-surface-variant tabular-nums">0 / 600</span>
+                </div>
+                <textarea id="contact-message" name="message" rows="6" required maxlength="600" placeholder="Write your message…"
+                          class="field-input px-gutter-md py-2.5 rounded-sm bg-surface border border-outline text-on-surface font-body text-body-md focus:border-primary focus:outline-none resize-y"
+                          aria-describedby="contact-message-error contact-message-counter"></textarea>
+                <span id="contact-message-error" class="font-body text-body-sm text-error" role="alert" hidden></span>
+              </div>
+
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md pt-gutter-xs">
+                <p class="font-body text-body-sm text-on-surface-variant inline-flex items-start gap-2 max-w-md">
+                  <span class="material-symbols-outlined text-title-sm text-primary shrink-0" aria-hidden="true">info</span>
+                  <span>This form validates locally and shows a success state. It does not send a message to the station.</span>
+                </p>
+                <button type="submit" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-3 rounded-sm bg-primary text-on-primary font-label text-label-lg hover:bg-secondary transition-colors whitespace-nowrap">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">send</span>
+                  <span>Send Message</span>
+                </button>
+              </div>
+
+              <span id="contact-form-status" class="font-body text-body-sm" role="status" aria-live="polite"></span>
+            </form>
+
+            <!-- SUCCESS PANEL -->
+            <div id="contact-success" hidden class="p-gutter-lg md:p-gutter-xl bg-surface border border-success/40 rounded-sm flex flex-col gap-gutter-md">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-success text-on-secondary shrink-0" aria-hidden="true">
+                  <span class="material-symbols-outlined text-title-lg">check</span>
+                </span>
+                <h3 class="font-headline text-headline-sm text-on-surface">Message captured locally</h3>
+              </div>
+              <p id="contact-success-message" class="font-body text-body-md text-on-surface-variant max-w-prose">Thank you. Your message was validated and captured for this demonstration — nothing was sent to a server.</p>
+              <div class="flex flex-wrap gap-gutter-sm pt-gutter-xs">
+                <button type="button" id="contact-send-another" class="inline-flex items-center gap-gutter-xs px-gutter-lg py-2.5 rounded-sm bg-primary text-on-primary font-label text-label-lg hover:bg-secondary transition-colors">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">edit</span>
+                  <span>Send another message</span>
+                </button>
+                <a href="index.html" class="group inline-flex items-center gap-gutter-xs px-gutter-lg py-2.5 rounded-sm border border-outline-variant text-on-surface hover:border-primary hover:text-primary transition-colors font-label text-label-lg">
+                  <span>Back to Home</span>
+                  <span class="material-symbols-outlined text-title-md arrow-slide" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- SIDEBAR -->
+          <aside class="lg:col-span-5 flex flex-col gap-gutter-lg">
+
+            <!-- Direct contacts -->
+            <div class="p-gutter-lg bg-surface-container-low border border-outline-variant rounded-sm flex flex-col gap-gutter-md">
+              <h2 class="font-headline text-headline-sm text-on-surface border-b border-outline-variant pb-gutter-sm">Direct Contacts</h2>
+
+              <a href="mailto:badeggiradio901fm@gmail.com" class="group flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-lg text-primary shrink-0" aria-hidden="true">mail</span>
+                <span class="flex flex-col gap-0.5 min-w-0">
+                  <span class="font-label text-label-sm uppercase text-on-surface-variant tracking-wider">Email</span>
+                  <span class="font-body text-body-md text-on-surface break-all group-hover:text-primary transition-colors">badeggiradio901fm@gmail.com</span>
+                </span>
+              </a>
+
+              <a href="tel:+2349138579001" class="group flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-lg text-primary shrink-0" aria-hidden="true">call</span>
+                <span class="flex flex-col gap-0.5 min-w-0">
+                  <span class="font-label text-label-sm uppercase text-on-surface-variant tracking-wider">Telephone</span>
+                  <span class="font-mono text-mono-md text-on-surface tabular-nums group-hover:text-primary transition-colors">+234 913 857 9001</span>
+                </span>
+              </a>
+
+              <a href="https://www.google.com/maps/search/?api=1&query=Uphill%2C+Minna%2C+Niger+State%2C+Nigeria" target="_blank" rel="noopener noreferrer" class="group flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-lg text-primary shrink-0" aria-hidden="true">location_on</span>
+                <span class="flex flex-col gap-0.5 min-w-0">
+                  <span class="font-label text-label-sm uppercase text-on-surface-variant tracking-wider">Studio Location</span>
+                  <span class="font-body text-body-md text-on-surface group-hover:text-primary transition-colors">Uphill, Minna, Niger State, Nigeria.</span>
+                </span>
+              </a>
+
+              <div class="pt-gutter-sm border-t border-outline-variant">
+                <span class="font-label text-label-sm uppercase text-on-surface-variant tracking-wider block mb-gutter-xs">Follow</span>
+                <div class="flex flex-wrap items-center gap-gutter-sm">
+                  <span class="inline-flex items-center justify-center w-9 h-9 border border-outline rounded-sm text-on-surface-variant hover:text-primary hover:border-primary transition-colors" aria-label="X / Twitter (placeholder)" title="X / Twitter">
+                    <svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                      <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                    </svg>
+                  </span>
+                  <span class="inline-flex items-center justify-center w-9 h-9 border border-outline rounded-sm text-on-surface-variant hover:text-primary hover:border-primary transition-colors" aria-label="Facebook (placeholder)" title="Facebook">
+                    <svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                      <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                    </svg>
+                  </span>
+                  <span class="inline-flex items-center justify-center w-9 h-9 border border-outline rounded-sm text-on-surface-variant hover:text-primary hover:border-primary transition-colors" aria-label="YouTube (placeholder)" title="YouTube">
+                    <svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                      <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                    </svg>
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Demo notice card -->
+            <div class="p-gutter-lg bg-primary-container border border-primary/30 rounded-sm text-on-primary-container flex flex-col gap-gutter-sm">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">info</span>
+                <h3 class="font-headline text-headline-sm">Demonstration Notice</h3>
+              </div>
+              <p class="font-body text-body-sm">This page is part of an independent redesign concept by Falalu Creative Studio. The contact form does not transmit messages and no data is stored. Use the real email or telephone above for genuine contact.</p>
+            </div>
+
+            <!-- Programme guide quick link -->
+            <a href="programmes.html" class="group inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-sm border border-outline-variant text-on-surface hover:border-primary hover:text-primary transition-colors font-label text-label-lg">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">calendar_month</span>
+              <span>Full Programme Guide</span>
+              <span class="material-symbols-outlined text-title-md arrow-slide" aria-hidden="true">arrow_forward</span>
+            </a>
+
+          </aside>
+
+        </div>
+      </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-secondary text-on-secondary border-t border-outline">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-section grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="w-9 h-9 bg-primary text-on-primary flex items-center justify-center font-headline text-title-md rounded-sm">BR</span>
+            <span class="font-headline text-title-lg text-on-secondary">BADEGGI RADIO 90.1 FM</span>
+          </div>
+          <p class="font-body text-body-sm text-outline-variant inline-flex items-start gap-2">
+            <span class="material-symbols-outlined text-title-md text-primary-container shrink-0" aria-hidden="true">location_on</span>
+            <span>Uphill, Minna, Niger State, Nigeria.</span>
+          </p>
+          <p class="font-body text-body-sm text-primary-container">Independent website redesign concept by Falalu Creative Studio. Not officially operated by Badeggi Radio 90.1 FM.</p>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <h3 class="font-label text-label-lg text-on-secondary uppercase">Navigation</h3>
+          <ul class="flex flex-col gap-gutter-xs font-body text-body-sm text-outline-variant">
+            <li><a href="index.html" class="hover:text-on-secondary transition-colors">Home</a></li>
+            <li><a href="news-listing.html" class="hover:text-on-secondary transition-colors">News</a></li>
+            <li><a href="hausa-news.html" class="hover:text-on-secondary transition-colors">Hausa News</a></li>
+            <li><a href="programmes.html" class="hover:text-on-secondary transition-colors">Programmes</a></li>
+            <li><a href="presenters.html" class="hover:text-on-secondary transition-colors">Presenters</a></li>
+            <li><a href="about.html" class="hover:text-on-secondary transition-colors">About</a></li>
+            <li><a href="contact.html" class="hover:text-on-secondary transition-colors">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <h3 class="font-label text-label-lg text-on-secondary uppercase">News Categories</h3>
+          <ul class="grid grid-cols-2 gap-gutter-xs font-body text-body-sm text-outline-variant">
+            <li><a href="news-listing.html" class="hover:text-on-secondary transition-colors">Politics</a></li>
+            <li><a href="news-listing.html" class="hover:text-on-secondary transition-colors">Business</a></li>
+            <li><a href="news-listing.html" class="hover:text-on-secondary transition-colors">Education</a></li>
+            <li><a href="news-listing.html" class="hover:text-on-secondary transition-colors">Technology</a></li>
+            <li><a href="news-listing.html" class="hover:text-on-secondary transition-colors">Sports</a></li>
+            <li><a href="news-listing.html" class="hover:text-on-secondary transition-colors">Entertainment</a></li>
+            <li><a href="news-listing.html" class="hover:text-on-secondary transition-colors">Community News</a></li>
+            <li><a href="news-listing.html" class="hover:text-on-secondary transition-colors">World News</a></li>
+          </ul>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <h3 class="font-label text-label-lg text-on-secondary uppercase">Contact</h3>
+          <ul class="flex flex-col gap-gutter-xs font-body text-body-sm text-outline-variant">
+            <li>
+              <a href="mailto:badeggiradio901fm@gmail.com" class="inline-flex items-start gap-2 hover:text-on-secondary transition-colors">
+                <span class="material-symbols-outlined text-title-md text-primary-container shrink-0" aria-hidden="true">mail</span>
+                <span class="break-all">badeggiradio901fm@gmail.com</span>
+              </a>
+            </li>
+            <li>
+              <a href="tel:+2349138579001" class="inline-flex items-center gap-2 hover:text-on-secondary transition-colors">
+                <span class="material-symbols-outlined text-title-md text-primary-container shrink-0" aria-hidden="true">call</span>
+                <span class="font-mono text-mono-sm tabular-nums">+234 913 857 9001</span>
+              </a>
+            </li>
+          </ul>
+          <div class="flex flex-wrap items-center gap-gutter-sm pt-gutter-xs">
+            <span class="inline-flex items-center justify-center w-9 h-9 border border-outline rounded-sm text-outline-variant hover:text-on-secondary hover:border-on-secondary transition-colors" aria-label="X / Twitter (placeholder)" title="X / Twitter">
+              <svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+              </svg>
+            </span>
+            <span class="inline-flex items-center justify-center w-9 h-9 border border-outline rounded-sm text-outline-variant hover:text-on-secondary hover:border-on-secondary transition-colors" aria-label="Facebook (placeholder)" title="Facebook">
+              <svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+              </svg>
+            </span>
+            <span class="inline-flex items-center justify-center w-9 h-9 border border-outline rounded-sm text-outline-variant hover:text-on-secondary hover:border-on-secondary transition-colors" aria-label="YouTube (placeholder)" title="YouTube">
+              <svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+              </svg>
+            </span>
+          </div>
+        </div>
+      </div>
+      <div class="border-t border-outline">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-gutter-md flex flex-col sm:flex-row items-center justify-between gap-gutter-sm">
+          <p class="font-body text-body-sm text-outline-variant">© <span id="copyright-year">2026</span> Badeggi Radio 90.1 FM Redesign Concept — Presented by Falalu Creative Studio. Demo content only.</p>
+          <p class="font-mono text-mono-sm text-outline-variant">FRONTEND DEMONSTRATION ONLY</p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var yearEl = document.getElementById('copyright-year');
+      if (yearEl) yearEl.textContent = String(new Date().getFullYear());
+
+      // Mobile nav
+      var menuBtn = document.getElementById('mobile-menu-btn');
+      var mobileNav = document.getElementById('mobile-nav-drawer');
+      if (menuBtn && mobileNav) {
+        menuBtn.addEventListener('click', function () {
+          var isHidden = mobileNav.hasAttribute('hidden');
+          if (isHidden) {
+            mobileNav.removeAttribute('hidden');
+            menuBtn.setAttribute('aria-expanded', 'true');
+            var icon = menuBtn.querySelector('span');
+            if (icon) icon.textContent = 'close';
+          } else {
+            mobileNav.setAttribute('hidden', '');
+            menuBtn.setAttribute('aria-expanded', 'false');
+            var icon2 = menuBtn.querySelector('span');
+            if (icon2) icon2.textContent = 'menu';
+          }
+        });
+      }
+
+      // Search drawer
+      var searchBtn = document.getElementById('search-toggle-btn');
+      var searchPanel = document.getElementById('search-bar-panel');
+      if (searchBtn && searchPanel) {
+        searchBtn.addEventListener('click', function () {
+          var hidden = searchPanel.hasAttribute('hidden');
+          if (hidden) {
+            searchPanel.removeAttribute('hidden');
+            searchBtn.setAttribute('aria-expanded', 'true');
+            var input = document.getElementById('global-search-input');
+            if (input) input.focus();
+          } else {
+            searchPanel.setAttribute('hidden', '');
+            searchBtn.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+
+      // ---- Contact form: validation + success state ----
+      var form = document.getElementById('contact-form');
+      var successPanel = document.getElementById('contact-success');
+      var successMessage = document.getElementById('contact-success-message');
+      var statusEl = document.getElementById('contact-form-status');
+      var sendAnotherBtn = document.getElementById('contact-send-another');
+      var messageCounter = document.getElementById('contact-message-counter');
+
+      var nameInput = document.getElementById('contact-name');
+      var emailInput = document.getElementById('contact-email');
+      var subjectInput = document.getElementById('contact-subject');
+      var messageInput = document.getElementById('contact-message');
+
+      function errorIdFor(field) {
+        return field.id + '-error';
+      }
+
+      function setFieldError(field, message) {
+        var err = document.getElementById(errorIdFor(field));
+        if (!err) return;
+        if (message) {
+          err.textContent = message;
+          err.removeAttribute('hidden');
+          field.setAttribute('aria-invalid', 'true');
+        } else {
+          err.textContent = '';
+          err.setAttribute('hidden', '');
+          field.removeAttribute('aria-invalid');
+        }
+      }
+
+      function validateField(field) {
+        var value = (field.value || '').trim();
+
+        if (field.name === 'name') {
+          if (!value) return 'Please enter your name.';
+          if (value.length < 2) return 'Please enter at least 2 characters.';
+          return '';
+        }
+
+        if (field.name === 'email') {
+          if (!value) return 'Please enter your email address.';
+          // Simple but practical email pattern
+          var re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+          if (!re.test(value)) return 'Please enter a valid email address.';
+          return '';
+        }
+
+        if (field.name === 'subject') {
+          if (!value) return 'Please choose a subject.';
+          return '';
+        }
+
+        if (field.name === 'message') {
+          if (!value) return 'Please write a message.';
+          if (value.length < 10) return 'Your message should be at least 10 characters.';
+          return '';
+        }
+
+        return '';
+      }
+
+      var fields = [nameInput, emailInput, subjectInput, messageInput].filter(Boolean);
+
+      // Clear errors as the user types/selects
+      fields.forEach(function (field) {
+        var evt = field.tagName === 'SELECT' ? 'change' : 'input';
+        field.addEventListener(evt, function () {
+          if (field.getAttribute('aria-invalid') === 'true') {
+            setFieldError(field, validateField(field));
+          }
+        });
+      });
+
+      // Character counter for message
+      if (messageInput && messageCounter) {
+        var updateCounter = function () {
+          var max = parseInt(messageInput.getAttribute('maxlength'), 10) || 600;
+          messageCounter.textContent = messageInput.value.length + ' / ' + max;
+        };
+        messageInput.addEventListener('input', updateCounter);
+        updateCounter();
+      }
+
+      if (form) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+
+          var firstInvalid = null;
+          fields.forEach(function (field) {
+            var msg = validateField(field);
+            setFieldError(field, msg);
+            if (msg && !firstInvalid) firstInvalid = field;
+          });
+
+          if (firstInvalid) {
+            if (statusEl) {
+              statusEl.textContent = 'Please fix the highlighted fields and try again.';
+              statusEl.className = 'font-body text-body-sm text-error';
+            }
+            firstInvalid.focus();
+            return;
+          }
+
+          // Success state
+          var name = nameInput ? nameInput.value.trim() : '';
+          if (successMessage && name) {
+            successMessage.textContent = 'Thank you, ' + name + '. Your message was validated and captured locally for this demonstration — nothing was sent to a server.';
+          }
+
+          form.setAttribute('hidden', '');
+          if (successPanel) {
+            successPanel.removeAttribute('hidden');
+            successPanel.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            if (sendAnotherBtn) sendAnotherBtn.focus();
+          }
+
+          if (statusEl) {
+            statusEl.textContent = '';
+            statusEl.className = 'font-body text-body-sm';
+          }
+        });
+      }
+
+      if (sendAnotherBtn) {
+        sendAnotherBtn.addEventListener('click', function () {
+          if (successPanel) successPanel.setAttribute('hidden', '');
+          if (form) {
+            form.removeAttribute('hidden');
+            form.reset();
+            fields.forEach(function (f) { setFieldError(f, ''); });
+            if (messageCounter) messageCounter.textContent = '0 / 600';
+            if (nameInput) nameInput.focus();
+          }
+        });
+      }
+
+      // Scroll reveal — respects reduced-motion
+      if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window) {
+        var observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.08, rootMargin: '0px 0px -60px 0px' });
+        document.querySelectorAll('[data-reveal]').forEach(function (el) {
+          observer.observe(el);
+        });
+      } else {
+        document.querySelectorAll('[data-reveal]').forEach(function (el) {
+          el.classList.add('is-visible');
+        });
+      }
+    })();
+  </script>
+
+</body>
+</html>
